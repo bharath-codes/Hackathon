@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat - Haritha Sahayak</title>
+
+    <!-- Google Fonts: Poppins for modern text, Manjari for Malayalam script legibility -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Manjari:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Your Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="chat-container">
+      <header class="chat-header">
+    <a href="index.html" class="back-arrow"><i class="fa-solid fa-arrow-left"></i></a>
+    <img src="assets/leaf-logo.svg" alt="AI Avatar" class="ai-avatar">
+    <div class="header-info">
+        <h1 id="chat-title">Haritha Sahayak</h1>
+        <p class="status">Online</p>
+    </div>
+
+    <!-- START: NEW EXPERT HELP BUTTON -->
+    <!-- This is a link that opens the phone dialer -->
+    <a href="tel:+911234567890" class="expert-help-btn" id="expertHelpBtn">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+    <!-- END: NEW EXPERT HELP BUTTON -->
+
+</header>
+
+      <!-- START: NEW WEATHER SECTION -->
+      <div class="weather-section" id="weatherSection">
+        <div class="weather-header" id="weatherHeader">
+          <div class="weather-header-left">
+            <i class="fa-solid fa-cloud-sun"></i>
+            <span id="weather-title">Today's Weather Forecast</span>
+          </div>
+          <i class="fa-solid fa-chevron-down" id="weatherToggleIcon"></i>
+        </div>
+        <div class="weather-content" id="weatherContent">
+          <!-- Weather data will be loaded here by JavaScript -->
+          <p class="loading-text">Fetching weather for your location...</p>
+        </div>
+      </div>
+      <!-- END: NEW WEATHER SECTION -->
+
+      <main id="chat-window" class="chat-window">
+        <!-- Chat messages will be dynamically inserted here by JavaScript -->
+      </main>
+
+      <!-- New Typing Indicator Element -->
+      <div class="typing-indicator" id="typingIndicator">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="suggested-prompts" id="suggested-prompts">
+        <!-- Suggested prompts will be dynamically inserted here -->
+      </div>
+
+      <footer class="chat-footer">
+        <div class="input-area">
+          <button class="icon-btn" id="uploadBtn" title="Upload Image">
+            <i class="fa-solid fa-paperclip"></i>
+          </button>
+          <input
+            type="text"
+            id="userInput"
+            class="user-input"
+            placeholder="Type your message here..."
+          />
+          <button class="icon-btn" id="micBtn" title="Use Voice">
+            <i class="fa-solid fa-microphone"></i>
+          </button>
+          <button class="icon-btn send-btn" id="sendBtn" title="Send">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <input type="file" id="imageUpload" accept="image/*" hidden />
+
+          <button class="icon-btn" id="uploadBtn" title="Upload Image">
+            <i class="fa-solid fa-paperclip"></i>
+          </button>
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

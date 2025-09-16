@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haritha Sahayak | Green Assistant</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- In index.html, inside <head> -->
+
+
+<!-- ADD BACK the Poppins & Manjari (for Malayalam) links -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Manjari:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Your Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="landing-page-wrapper">
+      <header class="main-header">
+        <div class="brand-logo">
+          <img src="assets/logo.827Z-removebg-preview.png" alt="Leaf Icon" class="logo-icon" />
+          <h1>Haritha Sahayak</h1>
+        </div>
+        <div class="header-lang-selector">
+          <i class="fa-solid fa-globe"></i>
+          <!-- This span will now be updated by JavaScript -->
+          <span id="headerLangText">English</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+      </header>
+
+      <main class="hero-content">
+        <h1 class="main-heading" data-translate-key="mainHeading">
+          Haritha Sahayak
+        </h1>
+        <h2 class="sub-heading" data-translate-key="subHeading">
+          Green Assistant
+        </h2>
+        <p class="description" data-translate-key="description">
+          Your AI-powered farming companion providing expert guidance in your
+          native language. Get personalized advice for crops, weather, pests,
+          and government schemes.
+        </p>
+
+        <div class="features-row">
+          <span data-translate-key="feature1"
+            ><i class="fa-solid fa-microphone-lines"></i> Voice & Text
+            Support</span
+          >
+          <span class="separator">→</span>
+          <span data-translate-key="feature2"
+            ><i class="fa-solid fa-leaf"></i> Crop Analysis</span
+          >
+          <span class="separator">→</span>
+          <span data-translate-key="feature3"
+            ><i class="fa-solid fa-user-doctor"></i> Expert Guidance</span
+          >
+        </div>
+
+        <div class="selection-area">
+          <p class="select-prompt" data-translate-key="selectPrompt">
+            Select your preferred language:
+          </p>
+          <div class="language-dropdown-wrapper">
+            <i class="fa-solid fa-globe"></i>
+            <!-- In index.html, replace the old <select> block -->
+
+            <select id="languageSelector" class="language-dropdown">
+                <option value="en">English</option>
+                <option value="ml">Malayalam (മലയാളം)</option>
+                <option value="hi">Hindi (हिन्दी)</option>
+                <option value="ta">Tamil (தமிழ்)</option>
+                <option value="te">Telugu (తెలుగు)</option>
+                <option value="kn">Kannada (ಕನ್ನಡ)</option>
+                <option value="bn">Bengali (বাংলা)</option>
+                <option value="mr">Marathi (मराठी)</option>
+                <option value="gu">Gujarati (ગુજરાતી)</option>
+                <option value="pa">Punjabi (ਪੰਜਾਬੀ)</option>
+                <option value="or">Odia (ଓଡ଼ିଆ)</option>
+              
+              
+            </select>
+          </div>
+
+          <a href="chat.html" id="startQueryBtn" class="cta-button">
+            <i class="fa-solid fa-comment-dots"></i>
+            <span data-translate-key="ctaButton">Start Your Query</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <p class="final-tagline" data-translate-key="finalTagline">
+            Get instant agricultural guidance in your language
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

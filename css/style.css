@@ -1,0 +1,552 @@
+/* --- General Reset & Setup --- */
+:root {
+    --primary-green: #278456;
+    --dark-green: #1c5f3e;
+    --accent-yellow-green: #a8c400;
+    --dark-text: #2c3e50;
+    --light-text: #555;
+    --white-color: #ffffff;
+    --border-color: #ddd;
+}
+
+body {
+    margin: 0;
+    /* Poppins is the preferred font */
+    font-family: 'Poppins', 'Manjari', sans-serif;
+    background-color: #f4f4f4;
+    color: var(--dark-text);
+}
+
+
+/* --- Page 1: Professional Landing Page Styles --- */
+
+.landing-page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* Semi-transparent green overlay on the hero image */
+    background: linear-gradient(rgba(18, 92, 54, 0.8), rgba(18, 92, 54, 0.8)), url('../assets/farmer.472Z.png') no-repeat center center/cover;
+}
+
+/* Header Styles */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: var(--primary-green);
+    color: var(--white-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Increased for spacing */
+}
+
+.logo-icon {
+    width: 48px;  /* Increased size */
+    height: 48px; /* Increased size */
+}
+
+.brand-logo h1 {
+    font-size: 1.7rem; /* Increased size to match logo */
+    margin: 0;
+    font-weight: 600;
+}
+
+.header-lang-selector {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+/* Hero Content Styles */
+.hero-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: var(--white-color);
+}
+
+.main-heading {
+    font-size: 4rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.sub-heading {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--accent-yellow-green);
+    margin: 5px 0 25px 0;
+}
+
+.description {
+    max-width: 600px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.features-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap; /* Ensure responsiveness */
+    justify-content: center;
+    gap: 15px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.features-row i {
+    margin-right: 8px;
+}
+
+.separator {
+    color: var(--accent-yellow-green);
+    opacity: 0.7;
+}
+
+/* Selection Area Styles */
+.selection-area {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.select-prompt {
+    font-size: 1rem;
+    margin: 0 0 15px 0;
+    font-weight: 600;
+}
+
+.language-dropdown-wrapper {
+    position: relative;
+    width: 250px;
+    margin: 0 auto;
+}
+
+.language-dropdown-wrapper .fa-globe {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--light-text);
+}
+
+.language-dropdown {
+    width: 100%;
+    /* The key change is the second value (padding-right) */
+    padding: 12px 40px 12px 45px; 
+    font-size: 1rem;
+    font-weight: 600;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    /* This background rule adds our custom arrow */
+    background: var(--white-color) url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23555%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E') no-repeat right 15px center;
+    background-size: 12px;
+    cursor: pointer;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: var(--primary-green);
+    color: var(--white-color);
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 25px;
+    transition: background-color 0.3s, transform 0.2s;
+    width: 250px;
+    box-sizing: border-box;
+}
+
+.cta-button:hover {
+    background-color: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+.cta-button.disabled {
+    background-color: #999;
+    cursor: not-allowed;
+    opacity: 0.7;
+    pointer-events: none; /* Prevents clicking */
+    transform: none; 
+}
+
+.final-tagline {
+    margin-top: 20px;
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* --- Page 2: Refined Chat Page Styles --- */
+
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #f0f2f5;
+    overflow: hidden;
+    font-family: 'Poppins', 'Manjari', sans-serif;
+}
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--primary-green);
+    color: var(--white-color);
+    padding: 10px 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    flex-shrink: 0;
+}
+
+.back-arrow {
+    color: var(--white-color);
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.ai-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: var(--white-color);
+    padding: 2px;
+}
+
+.header-info h1 {
+    font-size: 1.1rem;
+    margin: 0;
+    font-weight: 600;
+}
+.header-info .status {
+    font-size: 0.8rem;
+    margin: 0;
+    opacity: 0.8;
+}
+
+.chat-window {
+    flex-grow: 1;
+    padding: 20px 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Flexbox fix for merging messages and time */
+.chat-message {
+    display: flex; 
+    align-items: flex-end; 
+    gap: 15px; 
+    padding: 12px 18px;
+    border-radius: 20px;
+    max-width: 75%;
+    line-height: 1.5;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.user-message {
+    background-color: var(--primary-green);
+    color: var(--white-color);
+    align-self: flex-end;
+    border-bottom-right-radius: 5px;
+}
+
+.ai-message {
+    background-color: #ffffff;
+    color: var(--dark-text);
+    align-self: flex-start;
+    border-bottom-left-radius: 5px;
+}
+
+.message-content {
+    flex-grow: 1; 
+    word-break: break-word; 
+}
+
+.timestamp {
+    font-size: 0.75rem;
+    color: inherit; 
+    opacity: 0.7;
+    white-space: nowrap; 
+    flex-shrink: 0; 
+}
+
+/* Typing Indicator Animation */
+.typing-indicator {
+    display: none; 
+    align-items: flex-end;
+    gap: 5px;
+    padding: 12px 18px;
+    margin-left: 10px;
+    margin-bottom: 12px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    border-bottom-left-radius: 5px;
+    align-self: flex-start;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.typing-indicator span {
+    width: 8px;
+    height: 8px;
+    background-color: #ccc;
+    border-radius: 50%;
+    animation: bounce 1.3s infinite;
+}
+
+.typing-indicator span:nth-of-type(2) { animation-delay: 0.2s; }
+.typing-indicator span:nth-of-type(3) { animation-delay: 0.4s; }
+
+@keyframes bounce {
+    0%, 60%, 100% { transform: translateY(0); }
+    30% { transform: translateY(-8px); }
+}
+
+
+.suggested-prompts {
+    padding: 0 15px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.prompt-btn {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    color: var(--primary-green);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.prompt-btn:hover { background-color: #f7f7f7; }
+
+.chat-footer {
+    background-color: #f0f2f5;
+    padding: 10px 15px;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+    flex-shrink: 0;
+}
+
+.input-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #ffffff;
+    border-radius: 25px;
+    padding: 5px;
+}
+
+.user-input {
+    flex-grow: 1;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 1rem;
+    background-color: transparent;
+}
+.user-input:focus { outline: none; }
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.send-btn {
+    background-color: var(--primary-green);
+    color: var(--white-color);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+/* --- Weather Section Styles --- */
+.weather-section {
+    flex-shrink: 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.weather-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+.weather-header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.weather-header-left .fa-cloud-sun {
+    color: #337ab7; /* Blue for weather icon */
+}
+
+#weatherToggleIcon {
+    transition: transform 0.3s ease;
+}
+
+.weather-section.active #weatherToggleIcon {
+    transform: rotate(180deg);
+}
+.weather-section.active .weather-content {
+    display: block; 
+}
+
+.weather-content {
+    display: none; 
+    padding: 15px;
+    background-color: #ffffff;
+}
+
+.loading-text, .error-text {
+    text-align: center;
+    color: #777;
+}
+
+.current-weather {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+.current-weather-icon {
+    width: 64px;
+    height: 64px;
+}
+.current-temp {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+.current-details .location {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+.current-details .description {
+    text-transform: capitalize;
+    color: #555;
+}
+
+.rain-prediction {
+    font-weight: 600;
+    text-align: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    margin: 0 0 15px 0;
+    color: #337ab7;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+.detail-box .label {
+    font-size: 0.9rem;
+    color: #777;
+}
+.detail-box .value {
+    font-weight: 600;
+}
+
+.daily-forecast-title {
+    text-align: center;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+    color: var(--dark-text);
+}
+
+.daily-forecast {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: center;
+}
+.forecast-day {
+    flex: 1;
+    padding: 10px 5px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+.forecast-day .day {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+.forecast-day .icon {
+    width: 40px;
+    height: 40px;
+    margin: 5px 0;
+}
+.forecast-day .temp {
+    font-size: 0.9rem;
+}
+
+/* --- Styles for Functional Buttons --- */
+
+/* Style for the image preview inside a message bubble */
+.chat-image-preview {
+    max-width: 100%;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* Style for the mic button when it is actively listening */
+.icon-btn.listening i {
+    color: #e74c3c; /* Red color to indicate recording */
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.expert-help-btn {
+    color: var(--white-color);
+    font-size: 1.5rem; /* Makes the icon larger and easier to tap */
+    text-decoration: none;
+    margin-left: auto; /* This is the magic that pushes it to the right */
+    padding: 5px;
+    transition: transform 0.2s ease;
+}
